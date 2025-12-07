@@ -1,0 +1,15 @@
+[project]
+name = "gaming-companion"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "google-genai>=1.53.0",
+    "kokoro>=0.9.4",
+    "numpy>=2.3.5",
+    "ollama>=0.6.1",
+    "pyautogui>=0.9.54",
+    "pyscreeze>=1.0.1",
+    "soundfile>=0.13.1",
+]
